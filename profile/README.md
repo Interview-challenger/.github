@@ -17,7 +17,16 @@ actually stand. Password-protected, editable in place, in up to three languages.
 
 ## How it works
 
-[![The platform architecture](https://raw.githubusercontent.com/Interview-challenger/.github/main/profile/assets/architecture.png)](https://www.interviewchallenger.com)
+<a href="https://www.interviewchallenger.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Interview-challenger/.github/main/profile/assets/architecture-dark.svg" />
+    <img
+      alt="Architecture: a visitor reaches the landing page and the console, the FastAPI API queues the work, the Celery worker runs the generator, and the result is published as a private site."
+      src="https://raw.githubusercontent.com/Interview-challenger/.github/main/profile/assets/architecture-light.svg"
+      width="1260"
+    />
+  </picture>
+</a>
 
 One offer goes in, a private preparation site comes out. The API queues the job
 instead of holding the request open, a Celery worker runs the generation engine,
